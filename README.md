@@ -363,6 +363,3 @@ curl -X DELETE http://localhost:9000/books/{bookId}
 ```
 
 ---
-
-## 📁 Struktur Project
-
