@@ -1,0 +1,16 @@
+{
+  "name": "api-bookshelf",
+  "version": "1.0.0",
+  "description": "API Bookshelf dengan Express",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": ["bookshelf", "api", "express"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nanoid": "^3.3.8"
+  }
+}
